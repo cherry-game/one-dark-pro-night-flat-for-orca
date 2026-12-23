@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 2,
+  "id": "one-dark-pro-night-flat",
+  "publisher": "cherry-game",
+  "name": "One Dark Pro Night Flat for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Atom's iconic One Dark Pro Night Flat, with matching code and terminal colors.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "one-dark-pro-night-flat",
+        "title": "One Dark Pro Night Flat",
+        "path": "themes/one-dark-pro-night-flat.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "one-dark-pro-night-flat",
+        "title": "One Dark Pro Night Flat",
+        "path": "terminal/one-dark-pro-night-flat.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
